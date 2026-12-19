@@ -75,3 +75,55 @@ no wind/airspace/procedure data, flat projection, single airport, go-arounds/tra
 ## Next steps
 Manual-review labels (via the dashboard + Argos Atlas by hand), held-out evaluation, real licensed dataset, optional
 Isolation Forest comparison, published-hold-fix data, per-runway-direction peers.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["flight-pattern-analysis-by-tabz"]
+    root --> n0["src/ (9 files): Core source"]
+    root --> n1["data/ (2 files): Datasets"]
+    root --> n2["reports/ (2 files): Evaluation"]
+    root --> n3["scripts/ (1 files): Helper scripts"]
+    root --> n4["tests/ (1 files): Automated tests"]
+    root --> n5[".nojekyll: Project file"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `flight-pattern-analysis-by-tabz` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 23 |
+| **Primary Languages** | Python (12), HTML (1) |
+| **Tests** | Included |
+| **CI / Workflows** | Not configured |
+| **License** | Present (`LICENSE`) |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `data/` | Directory | 2 | Datasets and sample data |
+| `reports/` | Directory | 2 | Evaluation and audit reports |
+| `scripts/` | Directory | 1 | Helper and automation scripts |
+| `src/` | Directory | 9 | Core source code |
+| `tests/` | Directory | 1 | Automated test suite |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `.nojekyll` | File | 1 | Project file |
+| `app.py` | File | 1 | Application entrypoint |
+| `demo-data.json` | File | 1 | Structured JSON data / config |
+| `index.html` | File | 1 | Web application entry page |
+| `LICENSE` | File | 1 | License terms |
+| `README.md` | File | 1 | Project documentation |
+| `requirements.txt` | File | 1 | Python dependency manifest |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Install dependencies** | `pip install -r requirements.txt` |
+| **Run tests** | `pytest` or `python3 -m unittest discover -s tests` |
